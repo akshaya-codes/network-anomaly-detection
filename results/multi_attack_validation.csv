@@ -1,0 +1,2 @@
+model,training_files,testing_file,training_rows,testing_rows,features,accuracy,precision,recall,f1_score,false_positive_rate,true_negatives,false_positives,false_negatives,true_positives,training_seconds,prediction_seconds
+Random Forest multi-attack training,Tuesday-WorkingHours.pcap_ISCX.csv; Wednesday-workingHours.pcap_ISCX.csv,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,100000,288602,68,0.9992030547258854,0.0,0.0,0.0,0.0006722898747600202,288372,194,36,0,1.9376252919901162,0.19370195899682585

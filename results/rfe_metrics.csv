@@ -1,0 +1,2 @@
+model,dataset,sampling_seed,rows_used,original_features,selected_features,selection_seconds,test_rows,accuracy,precision,recall,f1_score,false_positive_rate,true_negatives,false_positives,false_negatives,true_positives,training_seconds,prediction_seconds
+Random Forest + RFE,Tuesday-WorkingHours.pcap_ISCX.csv,42,100000,68,20,3.7457150829868624,20000,0.99995,1.0,0.998389694041868,0.9991941982272361,0.0,19379,0,1,620,0.4567308330006199,0.014197041993611492

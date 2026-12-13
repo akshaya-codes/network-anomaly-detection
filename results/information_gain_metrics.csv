@@ -1,0 +1,2 @@
+model,dataset,sampling_seed,rows_used,original_features,selected_features,test_rows,accuracy,precision,recall,f1_score,false_positive_rate,true_negatives,false_positives,false_negatives,true_positives,training_seconds,prediction_seconds
+Random Forest + Information Gain,Tuesday-WorkingHours.pcap_ISCX.csv,42,100000,68,20,20000,0.9996,0.988835725677831,0.998389694041868,0.9935897435897436,0.0003612157490066567,19372,7,1,620,0.5202051670057699,0.02773212500324007

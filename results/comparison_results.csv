@@ -1,0 +1,5 @@
+Method,Features,Accuracy (%),Precision (%),Recall (%),F1-score (%),False-positive rate (%),Training time (s),Prediction time (s),Selection time (s)
+Baseline,68,99.99,100.0,99.6779,99.8387,0.0,0.94,0.0552,0.0
+Information Gain,20,99.96,98.8836,99.839,99.359,0.0361,0.4726,0.014,0.0
+Correlation,44,99.995,100.0,99.839,99.9194,0.0,0.5691,0.0285,0.0
+RFE,20,99.995,100.0,99.839,99.9194,0.0,0.4394,0.0142,3.6485
