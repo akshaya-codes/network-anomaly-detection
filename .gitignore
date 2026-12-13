@@ -1,0 +1,10 @@
+# Dataset (download separately, see README)
+data/raw/*.csv
+# Environments & local artifacts
+.venv/
+.venv_test/
+__pycache__/
+*.pyc
+.DS_Store
+backups/
+implementation_audit.zip

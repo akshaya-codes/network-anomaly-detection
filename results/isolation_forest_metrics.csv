@@ -1,0 +1,2 @@
+model,dataset,sampling_seed,normal_training_rows,test_rows,features_used,accuracy,precision,recall,f1_score,false_positive_rate,true_negatives,false_positives,false_negatives,true_positives,training_seconds,prediction_seconds
+Isolation Forest - Benign-Only Training,Tuesday-WorkingHours.pcap_ISCX.csv,42,20000,20000,68,0.8876,0.0,0.0,0.0,0.08395686051911863,17752,1627,621,0,0.09530141598952468,0.044802208998589776

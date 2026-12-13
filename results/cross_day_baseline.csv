@@ -1,0 +1,2 @@
+model,training_day,testing_day,training_rows,testing_rows,features,accuracy,precision,recall,f1_score,false_positive_rate,true_negatives,false_positives,false_negatives,true_positives,training_seconds,prediction_seconds
+Random Forest cross-day baseline,Tuesday,Wednesday,100000,100000,68,0.63524,0.0,0.0,0.0,0.0,63524,0,36476,0,0.8407635839976138,0.057941791994380765
