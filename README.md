@@ -16,7 +16,7 @@
 | Correlation filter (0.95) | 44 / 41 | 99.92% | 28.89% |
 | **RFE** | **20** | **99.92%** | **80.12%** |
 
-- **RFE keeps 20 of 68 features** (about 70% fewer) with no loss in same-day accuracy, and gives the best result on unseen DDoS traffic. It also roughly halves training time.
+- **RFE keeps 20 of 68 features** (about 70% fewer) with no loss in same-day accuracy, and roughly halves training time. Its 80.12% on Friday DDoS traffic is a single run: across three resampled training sets it averaged 76.6% ± 4.3%, against 77.8% with all 68 features, so on unseen traffic it is comparable to the baseline rather than better.
 - **Near-perfect same-day scores don't transfer to other days.** Training on Tuesday and testing on Wednesday, the model detected none of the attacks. Infiltration traffic was also missed.
 - **Interpretability:** permutation importance and SHAP show which flow features drive the model's decisions.
 
@@ -163,7 +163,7 @@ python src/compare_shap_selection.py
 
 The initial Tuesday experiment produced very high classification metrics for the baseline and reduced-feature models. In this experiment, correlation-based reduction retained 44 features and RFE retained 20 features while maintaining strong classification performance.
 
-Results differed substantially on Friday afternoon DDoS traffic. RFE achieved the highest F1-score in the recorded comparison, at approximately 80.12%, while correlation-based reduction achieved approximately 28.89%. The repeated-seed and sampling-robustness experiments also showed variation in performance across experimental settings.
+Results differed substantially on Friday afternoon DDoS traffic. RFE achieved the highest F1-score in the single recorded comparison, at approximately 80.12%, while correlation-based reduction achieved approximately 28.89%. The repeated experiments temper this: RFE averaged 78.7% ± 1.3% across three random seeds and 76.6% ± 4.3% across three resampled training sets, against a stable 77.8% for the 68-feature baseline. RFE's advantage on unseen DDoS traffic is therefore within run-to-run variation.
 
 Cross-day evaluation from Tuesday to Wednesday exposed a major generalisation problem: the baseline classified all test records as benign and detected none of the attacks. The Thursday Infiltration evaluation likewise failed to detect the attack records.
 
